@@ -1,0 +1,20 @@
+{
+  "name": "qn_scale_ble",
+  "package": "qn_scale_ble",
+  "version": "1.0.0",
+  "title": "مكتبة qn_scale_ble — مكتبة qn_scale_ble للغة APL للغة APL",
+  "description": "مكتبة qn_scale_ble للغة APL. كلمات عربية للغة APL تلف حزمة qn_scale_ble.",
+  "entry": "qn_scale_ble_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qn_scale_ble"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qn_scale_ble"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qn_scale_ble"
+}
